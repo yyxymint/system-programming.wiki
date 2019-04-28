@@ -61,5 +61,11 @@ ls명령어를 구현한 함수이다. opendir함수를 통해 현재 쉘이 실
 ### 10. command_mkdir
 mkdir는 입력한 option에 해당하는 문자열을 폴더명으로 하는 폴더를 만드는 명령어이므로 option의 개수가 0개라면 "missing operand"를 출력하고 함수를 종료한다. 그렇지 않다면 각각의 각각의 option에 해당하는 폴더명을 가지는 폴더를 만들기 위해 먼저 현재 경로위치를 알아낸 다음 "/" + "option"을 통해 절대경로를 저장한다. 이후 mkdir함수의 인자로 해당 절대경로를 지정하여 폴더를 생성한다.
 
-### 10. command_rmdir
+### 11. command_rmdir
 현재 폴더에서 option으로 들어온 모든 문자열을 이름으로 갖는 폴더를 삭제하는 함수이다. 위의 mkdir와 구현방식은 비슷하고 mkdir함수 대신 rmdir함수를 사용한다. 이때 여러 종류의 에러를 처리했는데 폴더가 아닌경우 "Not a directory"를, 폴더에 파일이나 디렉토리가 존재할 경우 "Directory not empty"를, 해당하는 폴더명이 현재 폴더에 존재하지 않을 경우 "No such file or directory"를 출력한다.
+
+### 12. command_cp
+아직 구현하지 못함
+
+### 13. command_mv
+폴더나 파일을 원하는 폴더로 이동하는 함수이다. 첫 번째 option으로 들어온 파일 또는 명령어를 두 번째 option에 해당하는 폴더로 이동시킨다. option에 들어온 파일 또는 폴더의 이름이 절대주소로 입력되었는지 상대주소로 입력되었는지 구분하여 명령어를 수행한다. "~/"로 시작한다면, 먼저 "/home/os"를 시작으로 그 뒤에 option에서 ~를 떼내어 문자열을 붙인다. "/"로 시작하지 않는다면 현재 폴더내의 파일이나 디렉토리를 이동하기를 원하는 것이므로 현재 위치를 알아낸 다음 그 뒤에 입력된 option의 이름을 붙인다. option이 0개이거나 1개인 경우 각각 "missing file operand"와 "missing destination file operand after"를 출력하고 함수를 종료한다.
