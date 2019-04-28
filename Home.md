@@ -64,7 +64,7 @@ mkdir는 입력한 option에 해당하는 문자열을 폴더명으로 하는 �
 ### 11. command_rmdir
 현재 폴더에서 option으로 들어온 모든 문자열을 이름으로 갖는 폴더를 삭제하는 함수이다. 위의 mkdir와 구현방식은 비슷하고 mkdir함수 대신 rmdir함수를 사용한다. 이때 여러 종류의 에러를 처리했는데 폴더가 아닌경우 "Not a directory"를, 폴더에 파일이나 디렉토리가 존재할 경우 "Directory not empty"를, 해당하는 폴더명이 현재 폴더에 존재하지 않을 경우 "No such file or directory"를 출력한다.
 
-### 12. command_cp
+### 12. [command_cp](https://github.com/HwangYeChan/system-programming/blob/master/cp.c)
 리눅스에서 복사를 수행하는 cp함수를 구현한 함수이다. 마지막 옵션을 제외한 모든 옵션에 해당하는 파일이나 디렉토리들을 마지막 옵션에 해당하는 디렉토리로 복사해준다. 권한 수정을 위해 umask 함수를 사용하였으며 read함수의 리턴값이 0이 아닌경우 계속하여 복사대상에 복사하는 방식으로 구현했다.
 
 ### 13. command_mv
