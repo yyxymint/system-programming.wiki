@@ -79,7 +79,10 @@ mkdir는 입력한 option에 해당하는 문자열을 폴더명으로 하는 �
 ### 16. [command_chmod](https://github.com/HwangYeChan/system-programming/blob/master/chmod.c)
 파일이나 디렉토리에 대한 사용자 권한을 수정할 수 있게 해주는 chmod명령어를 구현한 함수이다. 첫 번째 option으로 들어온 mode에 해당하는 값으로 두 번째 옵션부터 마지막 옵션으로 들어온 대상들에 대하여 원하는 mode로 파일 권한을 변경한다. cp와 마찬가지로 권한 수정을 위해 umask함수를 이용하였고 권한 변경에는 chmod함수를 사용했다.
 
-### 17. [main](https://github.com/HwangYeChan/system-programming/blob/master/main.c)
+### 17. [cat](https://github.com/HwangYeChan/system-programming/blob/master/cat.c)
+문자열을 이어붙혀 콘솔창에 출력해주는 cat 명령어를 구현한 함수이다. 인자로 들어오는 모든 option에 대해서 해당 파일의 내용을 출력한다. 열 수 없는 파일이라면 에러를 출력하고 다음 파일에 대한 내용을 출력한다.
+
+### 18. [main](https://github.com/HwangYeChan/system-programming/blob/master/main.c)
 main함수는 입력과 함수 호출이 대부분이라 크게 설명할 부분은 없다. 단 사용자의 입력이 "\n"인 경우는 아무 명령어도 수행하지 않고 다음 명령어 입력을 대기하도록 만들었다. 리눅스 쉘 처럼 매 명령어 입력 전에 현재 사용자에 대한 정보와 디렉토리의 위치를 출력한다. 구현되어 있지 않는 명령어를 처리하기위해 마지막에 system함수를 통해 모든 리눅스 명령어를 수행할 수 있도록 하였다.
 
 ***
