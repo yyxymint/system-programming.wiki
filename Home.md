@@ -73,7 +73,7 @@ mkdir는 입력한 option에 해당하는 문자열을 폴더명으로 하는 �
 ### 14. [command_chmod](https://github.com/HwangYeChan/system-programming/blob/master/chmod.c)
 파일이나 디렉토리에 대한 사용자 권한을 수정할 수 있게 해주는 chmod명령어를 구현한 함수이다. 첫 번째 option으로 들어온 mode에 해당하는 값으로 두 번째 옵션부터 마지막 옵션으로 들어온 대상들에 대하여 원하는 mode로 파일 권한을 변경한다. cp와 마찬가지로 권한 수정을 위해 umask함수를 이용하였고 권한 변경에는 chmod함수를 사용했다.
 
-### 15. [cat](https://github.com/HwangYeChan/system-programming/blob/master/cat.c)
+### 15. [command_cat](https://github.com/HwangYeChan/system-programming/blob/master/cat.c)
 문자열을 이어붙혀 콘솔창에 출력해주는 cat 명령어를 구현한 함수이다. 인자로 들어오는 모든 option에 대해서 해당 파일의 내용을 출력한다. 열 수 없는 파일이라면 에러를 출력하고 다음 파일에 대한 내용을 출력한다.
 
 ### 16. [do_pipe](https://github.com/HwangYeChan/system-programming/blob/master/pipe.c)
