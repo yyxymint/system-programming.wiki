@@ -80,22 +80,3 @@ mkdir는 입력한 option에 해당하는 문자열을 폴더명으로 하는 �
 main함수는 입력과 함수 호출이 대부분이라 크게 설명할 부분은 없다. 단 사용자의 입력이 "\n"인 경우는 아무 명령어도 수행하지 않고 다음 명령어 입력을 대기하도록 만들었다.
 
 ***
-
-## 3. 실행 결과
-### 1. command_pwd
-
-### 2. command_cd
-
-### 3. command_ls
-
-### 4. command_mkdir
-
-### 5. command_rmdir
-
-### 6. command_cp
-
-### 7. command_mv
-
-### 8. do_pipe
-
-### 9. do_redirection
